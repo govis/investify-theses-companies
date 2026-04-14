@@ -1,0 +1,25 @@
+.env
+venv/
+__pycache__/
+*.pyc
+Step_*
+.vscode/
+.idea/
+
+# Project Specific Outputs (Generated Data)
+gemini.txt
+Theses/
+Companies/
+CompanyList.json
+test_logos/
+test_metadata/
+test_generated_logos/
+test_generated_standalone/
+debug_logo/
+debug_logo_v2/
+debug_logo_v2/
+test_logos_standalone/
+skipped_companies.log
+
+# Logs
+*.log
